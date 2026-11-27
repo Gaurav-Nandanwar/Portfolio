@@ -1,0 +1,58 @@
+.words-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+  background: #141517;
+  will-change: transform, border-radius;
+}
+
+.words-preloader__stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  perspective: 900px;
+}
+
+.words-preloader__word {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: max-content;
+  margin: 0;
+  padding: 0 .04em;
+  color: #fff;
+  font: 500 clamp(1.7rem, 2.8vw, 2.6rem)/1.1 var(--font-raleway);
+  letter-spacing: -.035em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transform-origin: 50% 50%;
+  will-change: transform, opacity;
+}
+
+.words-preloader__word::after {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + .38em);
+  width: .15em;
+  height: .15em;
+  border-radius: 50%;
+  background: #fff;
+  content: "";
+  transform: translateY(-50%);
+}
+
+.words-preloader__word[data-long="true"] {
+  font-size: clamp(1.35rem, 2.45vw, 2.15rem);
+}
+
+@media (max-width: 760px) {
+  .words-preloader__word { font-size: clamp(1.65rem, 7vw, 2.15rem); }
+  .words-preloader__word[data-long="true"] {
+    font-size: clamp(1.2rem, 5.5vw, 1.7rem);
+  }
+}

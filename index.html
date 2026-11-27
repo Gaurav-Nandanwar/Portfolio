@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-motion="full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Gaurav Nandanwar, React Native App Developer focused on cross-platform apps, responsive UI, API integration, and performance.">
+  <meta property="og:title" content="Gaurav Nandanwar | React Native App Developer">
+  <meta property="og:description" content="Building mobile experiences that feel effortless.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7fafc">
+  <title>Gaurav Nandanwar | React Native App Developer</title>
+  <link rel="icon" type="image/png" href="./assets/gn-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+  <link rel="stylesheet" href="./css/themes.css?v=2">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/words-preloader.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <div class="page-gradient" aria-hidden="true"></div>
+  <div id="scene" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="words-preloader" id="wordsPreloader" role="status" aria-label="Gaurav Nandanwar portfolio">
+    <div class="words-preloader__stage" aria-hidden="true"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Gaurav Nandanwar home"><img src="./assets/gn-logo.png" width="56" height="56" alt=""></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-nav>Home</a><a href="#about" data-nav>About</a>
+      <a href="#skills" data-nav>Skills</a><a href="#experience" data-nav>Experience</a>
+      <a href="#projects" data-nav>Projects</a><a href="#contact" data-nav>Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="round-button settings-trigger" type="button" aria-label="Open portfolio settings" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="m19.4 15 .1.1a1.7 1.7 0 0 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 0 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 1 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 0 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 1 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 0 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 1 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 0 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2 2.9Z"/></svg>
+      </button>
+      <a class="contact-pill" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      <button class="round-button menu-trigger" id="menuTrigger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-scrim" id="mobileScrim"></div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#home" data-nav>Home <span>01</span></a><a href="#about" data-nav>About <span>02</span></a>
+    <a href="#skills" data-nav>Skills <span>03</span></a><a href="#experience" data-nav>Experience <span>04</span></a>
+    <a href="#projects" data-nav>Projects <span>05</span></a><a href="#contact" data-nav>Contact <span>06</span></a>
+  </nav>
+
+  <main>
+    <section class="hero section-shell" id="home" data-section>
+      <div class="hero-main reveal">
+        <p class="hero-name" data-config="name">Gaurav Nandanwar</p>
+        <p class="eyebrow"><span class="status-dot"></span> <span data-config="role">React Native App Developer</span> <span class="eyebrow-location">— <span data-config="location">Nagpur, India</span></span></p>
+        <h1>Building mobile<br>experiences that feel<br><span class="accent-text">effortless.</span></h1>
+        <p class="hero-summary">I build cross-platform mobile applications with React Native, focusing on clean interfaces, reliable functionality, reusable components and performance.</p>
+        <div class="hero-actions">
+          <a class="button button-primary magnetic" href="#projects">View My Work <span>↘</span></a>
+          <a class="button button-glass magnetic" href="#contact">Let's Talk <span>↗</span></a>
+          <button class="text-link resume-link" type="button" data-resume>Download Resume <span>↓</span></button>
+        </div>
+      </div>
+      <div class="hero-aside reveal" aria-hidden="true">
+        <!-- <div class="hero-orbit"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core"></div><i class="orbit-node node-a"></i><i class="orbit-node node-b"></i><i class="orbit-node node-c"></i></div> -->
+        <span class="mono-label">BUILD / ITERATE / REFINE</span>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> Scroll to explore</a>
+      <div class="hero-index mono-label">PORTFOLIO — 2026 <span>01 / 06</span></div>
+    </section>
+
+    <section class="content-section section-shell about-section" id="about" data-section>
+      <div class="section-top reveal"><p class="eyebrow">[ 01 — About ]</p><span class="section-number">01</span></div>
+      <div class="about-grid">
+        <h2 class="display-heading reveal">Thoughtful apps.<br><span class="muted-heading">Built for real life.</span></h2>
+        <div class="about-copy reveal">
+          <p>I’m Gaurav, a React Native developer based in Nagpur. I enjoy turning product ideas into mobile experiences that feel clear, dependable and easy to use.</p>
+          <p>My work spans Android and iOS, from responsive interfaces and reusable components to API integration, performance improvements and testing. I work closely with teams through the Agile product cycle, from early design decisions to release-ready features.</p>
+          <a class="inline-link" href="#experience">More about my experience <span>↘</span></a>
+        </div>
+      </div>
+      <div class="stat-grid reveal">
+        <article class="stat-card"><strong>1<span>+</span></strong><span>Year experience</span></article>
+        <article class="stat-card"><strong>03</strong><span>Featured projects</span></article>
+        <article class="stat-card"><strong>Android<br><em>&amp; iOS</em></strong><span>Cross-platform apps</span></article>
+        <article class="stat-card"><strong>React Native</strong><span>Primary focus</span></article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell skills-section" id="skills" data-section>
+      <div class="section-top reveal"><p class="eyebrow">[ 02 — Toolkit ]</p><span class="section-number">02</span></div>
+      <div class="section-intro reveal"><h2 class="display-heading">Tools for making<br><span class="muted-heading">good things work.</span></h2><p class="section-note">A practical toolkit for taking mobile products from interface to implementation.</p></div>
+      <div class="skill-filters reveal" role="group" aria-label="Filter skill categories"></div>
+      <div class="skills-grid" id="skillsGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="content-section section-shell experience-section" id="experience" data-section>
+      <div class="section-top reveal"><p class="eyebrow">[ 03 — Experience ]</p><span class="section-number">03</span></div>
+      <div class="section-intro reveal"><h2 class="display-heading">Built with people.<br><span class="muted-heading">Shipped with purpose.</span></h2></div>
+      <article class="experience-card reveal">
+        <div class="timeline-rail"><span></span></div>
+        <div class="experience-meta"><span class="experience-date">03/2025 — 03/2026</span><span class="experience-location">Nagpur, India</span></div>
+        <div class="experience-content">
+          <p class="eyebrow" data-experience="role">React Native Developer</p><h3 data-experience="company">Stepone Technologies Pvt Ltd</h3>
+          <p class="experience-summary">Developed and improved cross-platform mobile features across the product lifecycle, working from design and stakeholder feedback through implementation and testing.</p>
+          <ul class="experience-points">
+            <li>Built new features from stakeholder feedback and delivered end-to-end from design through implementation and testing.</li>
+            <li>Created reusable components to improve consistency and code maintainability.</li>
+            <li>Enhanced app performance and supported reliable mobile user experiences.</li>
+            <li>Provided technical guidance through the product lifecycle and collaborated using Agile methodologies.</li>
+          </ul>
+          <div class="experience-tags"><button class="tag skill-link" type="button" data-skill="React Native">React Native</button><button class="tag skill-link" type="button" data-skill="JavaScript (ES6+)">JavaScript</button><span class="tag">Agile development</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-section section-shell projects-section" id="projects" data-section>
+      <div class="section-top reveal"><p class="eyebrow">[ 04 — Selected work ]</p><span class="section-number">04</span></div>
+      <div class="projects-heading reveal"><h2 class="display-heading">Projects with<br><span class="muted-heading">a purpose.</span></h2><p class="section-note">A selection of live mobile products and the workflows behind them.</p></div>
+      <div class="project-toolbar reveal"><div class="project-filters" role="group" aria-label="Filter projects"></div><label class="project-search"><span class="sr-only">Search projects</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="projectSearch" type="search" placeholder="Find a project" autocomplete="off"></label></div>
+      <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+      <p class="project-disclaimer reveal">Project descriptions summarize the responsibilities and features documented in my resume. Some projects are private live products.</p>
+    </section>
+
+    <section class="content-section section-shell education-section" id="education" data-section>
+      <div class="section-top reveal"><p class="eyebrow">[ 05 — Education ]</p><span class="section-number">05</span></div>
+      <div class="education-grid">
+        <div class="reveal"><h2 class="display-heading">Learning that<br><span class="muted-heading">keeps moving.</span></h2><div class="cert-card"><span class="cert-icon">✳</span><div><span class="mono-label">CERTIFICATION</span><h3>TCS ION Career Edge — Young Professional</h3></div></div></div>
+        <div class="education-list" id="educationList"></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact" data-section>
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="section-top reveal"><p class="eyebrow">[ 06 — Contact ]</p><span class="section-number">06</span></div>
+      <div class="contact-grid">
+        <div class="contact-copy reveal"><h2 class="display-heading">Let's build<br>something <span class="accent-text">useful.</span></h2><p>Have a project, opportunity, or idea in mind? Let's talk.</p><div class="contact-details" id="contactDetails"></div><div class="social-links" id="socialLinks"></div></div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label>Name<input name="name" autocomplete="name" required minlength="2" aria-describedby="name-error"><small class="field-error" id="name-error" data-error="name"></small></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required aria-describedby="email-error"><small class="field-error" id="email-error" data-error="email"></small></label>
+          <label>Subject<input name="subject" required minlength="3" aria-describedby="subject-error"><small class="field-error" id="subject-error" data-error="subject"></small></label>
+          <label>Message<textarea name="message" rows="4" required minlength="10" aria-describedby="message-error"></textarea><small class="field-error" id="message-error" data-error="message"></small></label>
+          <button class="button button-primary form-submit" type="submit"><span>Send Message</span><span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">Your message opens in your email app; it is not sent to a server from this page.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="ticker" aria-label="React Native, mobile development, clean UI, performance, cross-platform, JavaScript"><div class="ticker-track"><span>REACT NATIVE <i></i> MOBILE DEVELOPMENT <i></i> CLEAN UI <i></i> PERFORMANCE <i></i> CROSS-PLATFORM <i></i> JAVASCRIPT <i></i></span><span aria-hidden="true">REACT NATIVE <i></i> MOBILE DEVELOPMENT <i></i> CLEAN UI <i></i> PERFORMANCE <i></i> CROSS-PLATFORM <i></i> JAVASCRIPT <i></i></span></div></div>
+    <div class="footer-main">    <div><a class="footer-brand" href="#home"><span data-config="name">Gaurav Nandanwar</span><i>.</i></a><p>React Native App Developer<br>Building mobile experiences that feel effortless.</p></div><div class="footer-nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div><div class="footer-contact" id="footerContact"></div></div>
+    <div class="footer-bottom"><span>© 2026 <span data-config="name">Gaurav Nandanwar</span></span><a href="#home">Back to top ↑</a><span>Nagpur, India</span></div>
+  </footer>
+
+  <div class="drawer-scrim" id="settingsScrim"></div>
+  <aside class="settings-drawer" id="settingsDrawer" aria-hidden="true" aria-labelledby="settingsTitle">
+    <div class="drawer-heading"><div><span class="eyebrow">PERSONALIZE</span><h2 id="settingsTitle">Portfolio settings</h2></div><button class="round-button drawer-close" type="button" aria-label="Close settings">×</button></div>
+    <p class="drawer-description">Tune the palette and motion to suit your visit. Your preferences are saved on this device.</p>
+    <fieldset class="setting-group"><legend>Theme</legend><div class="segmented-control" id="themeOptions"><button type="button" data-value="light">Light</button><button type="button" data-value="dark">Dark</button><button type="button" data-value="system">System</button></div></fieldset>
+    <fieldset class="setting-group"><legend>Motion</legend><div class="segmented-control" id="motionOptions"><button type="button" data-value="full">Full motion</button><button type="button" data-value="reduced">Reduced</button></div></fieldset>
+    <p class="settings-footnote">The animated background pauses while this tab is hidden.</p>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-modal-close></div><article class="modal-panel">
+      <button class="round-button modal-close" type="button" aria-label="Close project details" data-modal-close>×</button>
+      <div class="modal-cover project-cover"></div><div class="modal-content">
+        <p class="eyebrow" id="modalMeta"></p><h2 id="modalTitle"></h2><p class="modal-description" id="modalDescription"></p>
+        <h3>Key features</h3><ul id="modalFeatures"></ul><div class="modal-tech" id="modalTech"></div><div class="modal-links" id="modalLinks"></div>
+      </div>
+    </article>
+  </dialog>
+  <script type="module" src="./js/main.js?v=2"></script>
+</body>
+</html>
